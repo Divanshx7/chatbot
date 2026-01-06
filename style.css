@@ -1,0 +1,41 @@
+body {
+    background: linear-gradient(to right, #667eea, #764ba2);
+    font-family: Arial;
+}
+
+.chatbox {
+    width: 420px;
+    background: white;
+    margin: 60px auto;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+#messages {
+    height: 320px;
+    overflow-y: auto;
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+
+.user {
+    text-align: right;
+    color: blue;
+}
+
+.bot {
+    text-align: left;
+    color: green;
+}
+
+input {
+    width: 75%;
+    padding: 8px;
+}
+
+button {
+    padding: 8px 12px;
+    background: #667eea;
+    color: white;
+    border: none;
+}
